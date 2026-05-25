@@ -1,0 +1,4 @@
+mcp:
+  server: "https://mcp.example.com"    # replace with your MCP server URL
+  project: "visuol"
+  token: "REPLACE_WITH_YOUR_TOKEN"     # put real token in environment, not here
